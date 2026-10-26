@@ -135,10 +135,12 @@ li {
     transition: all 0.3s ease;
 }
 
-.navLogo:hover {
-    filter: invert(1) drop-shadow(0 0 2px var(--text-primary))
-        drop-shadow(0 0 6px var(--item-color))
-        drop-shadow(0 0 12px var(--item-color));
+@media (hover: hover) {
+    .navLogo:hover {
+        filter: invert(1) drop-shadow(0 0 2px var(--text-primary))
+            drop-shadow(0 0 6px var(--item-color))
+            drop-shadow(0 0 12px var(--item-color));
+    }
 }
 
 .navMenu {
@@ -152,19 +154,21 @@ li {
     transition: all 0.3s ease;
 }
 
-.navMenu a:hover {
-    color: var(--text-primary);
-    text-shadow:
-        0 0 2px var(--text-primary),
-        0 0 4px var(--text-primary),
-        0 0 6px var(--item-color),
-        0 0 9px var(--item-color),
-        0 0 12px var(--item-color),
-        0 0 16px var(--item-color),
-        0 0 32px var(--item-color),
-        0 0 64px var(--item-color),
-        0 0 96px var(--item-color),
-        0 0 128px var(--item-color);
+@media (hover: hover) {
+    .navMenu a:hover {
+        color: var(--text-primary);
+        text-shadow:
+            0 0 2px var(--text-primary),
+            0 0 4px var(--text-primary),
+            0 0 6px var(--item-color),
+            0 0 9px var(--item-color),
+            0 0 12px var(--item-color),
+            0 0 16px var(--item-color),
+            0 0 32px var(--item-color),
+            0 0 64px var(--item-color),
+            0 0 96px var(--item-color),
+            0 0 128px var(--item-color);
+    }
 }
 
 .navAbout .navAbout a,
@@ -259,8 +263,10 @@ li {
     pointer-events: none;
 }
 
-*:hover > .clickBox {
-    opacity: 1;
+@media (hover: hover) {
+    *:hover > .clickBox {
+        opacity: 1;
+    }
 }
 
 .clickBox img {
@@ -377,8 +383,10 @@ li {
     transition: all 0.3s ease;
 }
 
-#homeProjects a:hover img {
-    opacity: 0.25;
+@media (hover: hover) {
+    #homeProjects a:hover img {
+        opacity: 0.25;
+    }
 }
 
 #homeNews {
@@ -421,8 +429,10 @@ li {
     transition: all 0.3s ease;
 }
 
-#homeNews .link:hover {
-    color: var(--text-secondary);
+@media (hover: hover) {
+    #homeNews .link:hover {
+        color: var(--text-secondary);
+    }
 }
 
 .about {
@@ -452,15 +462,17 @@ li {
     transition: all 0.3s ease;
 }
 
-.serviceItem:hover {
-    box-shadow:
-        0 0 2px var(--text-primary),
-        0 0 4px var(--text-primary),
-        0 0 6px var(--item-color),
-        0 0 9px var(--item-color),
-        0 0 16px var(--item-color),
-        0 0 32px var(--item-color),
-        0 0 64px var(--item-color);
+@media (hover: hover) {
+    .serviceItem:hover {
+        box-shadow:
+            0 0 2px var(--text-primary),
+            0 0 4px var(--text-primary),
+            0 0 6px var(--item-color),
+            0 0 9px var(--item-color),
+            0 0 16px var(--item-color),
+            0 0 32px var(--item-color),
+            0 0 64px var(--item-color);
+    }
 }
 
 .serviceItem img {
@@ -512,10 +524,12 @@ li {
     transition: all 0.3s ease;
 }
 
-.history tr:hover .year div,
-.history tr:has(~ tr:hover) .year div {
-    width: 0.8rem;
-    height: 0.8rem;
+@media (hover: hover) {
+    .history tr:hover .year div,
+    .history tr:has(~ tr:hover) .year div {
+        width: 0.8rem;
+        height: 0.8rem;
+    }
 }
 
 .history .vl {
@@ -577,15 +591,17 @@ li {
     transition: all 0.3s ease;
 }
 
-.orgItem:hover {
-    box-shadow:
-        0 0 2px var(--text-primary),
-        0 0 4px var(--text-primary),
-        0 0 6px var(--item-color),
-        0 0 9px var(--item-color),
-        0 0 16px var(--item-color),
-        0 0 32px var(--item-color),
-        0 0 64px var(--item-color);
+@media (hover: hover) {
+    .orgItem:hover {
+        box-shadow:
+            0 0 2px var(--text-primary),
+            0 0 4px var(--text-primary),
+            0 0 6px var(--item-color),
+            0 0 9px var(--item-color),
+            0 0 16px var(--item-color),
+            0 0 32px var(--item-color),
+            0 0 64px var(--item-color);
+    }
 }
 
 .orgItem small {
@@ -644,15 +660,17 @@ li {
     transition: all 0.3s ease;
 }
 
-.message:hover {
-    box-shadow:
-        0 0 2px var(--text-primary),
-        0 0 4px var(--text-primary),
-        0 0 6px var(--item-color),
-        0 0 9px var(--item-color),
-        0 0 16px var(--item-color),
-        0 0 32px var(--item-color),
-        0 0 64px var(--item-color);
+@media (hover: hover) {
+    .message:hover {
+        box-shadow:
+            0 0 2px var(--text-primary),
+            0 0 4px var(--text-primary),
+            0 0 6px var(--item-color),
+            0 0 9px var(--item-color),
+            0 0 16px var(--item-color),
+            0 0 32px var(--item-color),
+            0 0 64px var(--item-color);
+    }
 }
 
 .messageSignature {
@@ -685,9 +703,11 @@ li {
     transition: all 0.3s ease;
 }
 
-#projects a:hover {
-    transform: scale(0.95);
-    border-radius: 0;
+@media (hover: hover) {
+    #projects a:hover {
+        transform: scale(0.95);
+        border-radius: 0;
+    }
 }
 
 #projects h4 {
@@ -700,11 +720,18 @@ li {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    opacity: 0.5;
     transition: all 0.3s ease;
 }
 
-#projects a:hover img {
-    opacity: 0.25;
+@media (hover: hover) {
+    #projects img {
+        opacity: 1;
+    }
+
+    #projects a:hover img {
+        opacity: 0.25;
+    }
 }
 
 #projects .clickBox {
@@ -777,9 +804,11 @@ li {
     transition: all 0.3s ease;
 }
 
-#project .back:hover {
-    color: var(--bg-color);
-    background-color: var(--text-primary);
+@media (hover: hover) {
+    #project .back:hover {
+        color: var(--bg-color);
+        background-color: var(--text-primary);
+    }
 }
 
 #project .back span {
@@ -795,8 +824,10 @@ li {
     transition: all 0.3s ease;
 }
 
-#project .back:hover span {
-    border-color: var(--bg-color);
+@media (hover: hover) {
+    #project .back:hover span {
+        border-color: var(--bg-color);
+    }
 }
 
 #project .swiper-slide {
@@ -841,15 +872,17 @@ li {
     transition: all 0.3s ease;
 }
 
-.newsCard:hover {
-    box-shadow:
-        0 0 2px var(--text-primary),
-        0 0 4px var(--text-primary),
-        0 0 6px var(--item-color),
-        0 0 9px var(--item-color),
-        0 0 16px var(--item-color),
-        0 0 32px var(--item-color),
-        0 0 64px var(--item-color);
+@media (hover: hover) {
+    .newsCard:hover {
+        box-shadow:
+            0 0 2px var(--text-primary),
+            0 0 4px var(--text-primary),
+            0 0 6px var(--item-color),
+            0 0 9px var(--item-color),
+            0 0 16px var(--item-color),
+            0 0 32px var(--item-color),
+            0 0 64px var(--item-color);
+    }
 }
 
 .newsCard small {
@@ -889,8 +922,10 @@ li {
     transition: all 0.3s ease;
 }
 
-.contact .mapBox:hover .map {
-    opacity: 0.25;
+@media (hover: hover) {
+    .contact .mapBox:hover .map {
+        opacity: 0.25;
+    }
 }
 
 .contact .building {
